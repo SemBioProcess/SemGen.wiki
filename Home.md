@@ -1,8 +1,10 @@
 ### Goals for Auckland (April):#
 **Demo model merging, using a new, D3 graphical display for model visualization.**
+
 *Workbench/stage for models and components
 
 **Demo some “interesting” queries over a whole bunch (25 -- 100?) of annotated CellML models.**
+
 -A bit unclear on what is meant by this goal, could someone clarify?
 
 ### Long Term Goals:#
