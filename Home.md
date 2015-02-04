@@ -10,7 +10,7 @@
 ### Long Term Goals:#
 **Replace the existing Extractor and Merger tools in SemGen with a single drag-and-drop "Composer" tool that uses D3 visualization to support model extraction and merging workflows.**
 
-*Separate extractor logic from the tab UI.
+* Separate extractor logic from the tab UI.
 
 **Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. For example, "arterial resistance" and "arteriolar resistance"   A second example: total aortic <flow rate> vs. the same flow rate expressed as the product of a <flow rate per unit area> times a <cross-sectional area> of aorta. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users. Establishing semantic similarity between properties requires formalizing and stablizing the OPB semantic model of property classes and relations; a work in progress but nearing completion.**
 
@@ -18,9 +18,9 @@
 
 **Search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).**
 
-*Set up server for storing RDF triples.
-*Create methods for interfacing with server.
-*Create logic for interpreting database format.
+* Set up server for storing RDF triples.
+* Create methods for interfacing with server.
+* Create logic for interpreting database format.
 
 **Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats.** 
 
@@ -34,22 +34,25 @@
 
 **Public release of the SemSim API**
 
+***
+
 ### Enhancements#
+
 Annotation:
-*Show process participants in annotation panel
-*Set highlighted text in the code editor as the free text
-*Copy annotations between codewords
-*Paper citations
-*Ability to create composite annotations without attaching them to codewords/submodels.
-*Ability to hide codewords/submodels
-*User settable flags for annotator lists. 
+* Show process participants in annotation panel
+* Set highlighted text in the code editor as the free text
+* Copy annotations between codewords
+* Paper citations
+* Ability to create composite annotations without attaching them to codewords/submodels.
+* Ability to hide codewords/submodels
+* User settable flags for annotator lists. 
 
 Extractor:
 
 Merger:
-*Specify/import model annotations for merged model
+* Specify/import model annotations for merged model
 
 SemSim:
 
 General:
-*Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
+* Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
