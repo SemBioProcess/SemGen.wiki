@@ -49,6 +49,7 @@ Annotation:
 * View Paper in Text Display
 * Compile CellML and show equations/compartments
 * Display descriptions in ontology term reference selection dialogs
+* Mark codewords using custom annotations
 
 Extractor:
 
