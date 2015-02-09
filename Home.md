@@ -46,6 +46,8 @@ Annotation:
 * Ability to create composite annotations without attaching them to codewords/submodels.
 * Ability to hide codewords/submodels
 * User settable flags for annotator lists. 
+* View Paper in Text Display
+* Compile CellML and show equations/compartments
 
 Extractor:
 
