@@ -1,7 +1,7 @@
 ### Goals for Auckland (April):#
 **Demo model merging, using a new, D3 graphical display for model visualization.**
 
-*Workbench/stage for models and components
+* Workbench/stage for models and components
 
 **Demo some “interesting” queries over a whole bunch (25 -- 100?) of annotated CellML models.**
 
@@ -48,6 +48,7 @@ Annotation:
 * User settable flags for annotator lists. 
 * View Paper in Text Display
 * Compile CellML and show equations/compartments
+* Display descriptions in ontology term reference selection dialogs
 
 Extractor:
 
