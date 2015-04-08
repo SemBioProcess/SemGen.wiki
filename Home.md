@@ -11,7 +11,9 @@
 
 * Create a centralized repository of SemSim models (VPRKB?) and allow SemGen users to search and retrieve models from the repository. We will need to maintain a distinction between the uses/goals of a VPRKB and those of a PhysioMap. Perhaps they can be identical, but VPR use-cases (e.g., mappings to gene DBs) and PhysioMap use-cases (e.g., multiscale reasoning beyond CV use-cases) may require separate, but surely compatible, implementations.
 
-* Improve clean-up of merged models, e.g. removing orphaned parts of model 
+* Improve clean-up of merged models, e.g. removing orphaned parts of model
+
+* Create PhysioMap visualization for models on the Stage
 
 ## Annotation
 * Recursive processing of CellML units for automated property annotation
