@@ -9,19 +9,19 @@
 
 * Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).
 
-- Set up server for storing RDF triples.
-- Create methods for interfacing with server.
-- Create logic for interpreting database format.
+** Set up server for storing RDF triples.
+** Create methods for interfacing with server.
+** Create logic for interpreting database format.
 
-*Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
+* Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
 
-**Allow models originating from CellML to be merged with other models from other formats.**
+* Allow models originating from CellML to be merged with other models from other formats.
 
-**Develop SemSim-to-MATLAB converter**
+* Develop SemSim-to-MATLAB converter
 
-**Develop SemSim-to-SBML converter**
+* Develop SemSim-to-SBML converter
 
-**Refine SBML-to-SemSim converter**
+* Refine SBML-to-SemSim converter
 
 **Public release of the SemSim API**
 
