@@ -64,9 +64,9 @@
 * Refine SBML-to-SemSim converter
 
 ## SemSim API
-* Public release of the SemSim API
-
 * Formally defining and possibly renaming SemSim base object properties
+
+* Public release of the SemSim API
 
 ## General
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
