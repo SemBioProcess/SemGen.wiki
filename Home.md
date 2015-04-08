@@ -13,17 +13,6 @@
 
 * Improve clean-up of merged models, e.g. removing orphaned parts of model 
 
-## Model translation
-* Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
-
-* Allow models originating from CellML to be merged with other models from other formats.
-
-* Develop SemSim-to-MATLAB converter
-
-* Develop SemSim-to-SBML converter
-
-* Refine SBML-to-SemSim converter
-
 ## Annotation
 * Recursive processing of CellML units for automated property annotation
 
@@ -62,6 +51,17 @@
 * Display descriptions in ontology term reference selection dialogs
 
 * Mark codewords using custom annotations such as the provenance for a parameter value
+
+## Model translation
+* Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
+
+* Allow models originating from CellML to be merged with other models from other formats.
+
+* Develop SemSim-to-MATLAB converter
+
+* Develop SemSim-to-SBML converter
+
+* Refine SBML-to-SemSim converter
 
 ## SemSim API
 * Public release of the SemSim API
