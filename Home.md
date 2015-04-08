@@ -1,7 +1,11 @@
 # Long Term Goals
 ## Modular composition
-* Replace the existing Extractor and Merger tools in SemGen with a single drag-and-drop "Composer" tool that uses D3 visualization to support model extraction and merging workflows.
+* Replace the existing Extractor and Merger tools in SemGen with Stage tool
     - Separate extractor logic from the tab UI.
+
+* Get the Stage working on non-Windows machines
+
+* Improve submodel layouts and rendering performance in Stage
 
 * Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users. Establishing semantic similarity between properties requires formalizing and stablizing the OPB semantic model of property classes and relations; a work in progress but nearing completion.
 
