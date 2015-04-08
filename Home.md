@@ -1,4 +1,4 @@
-# Long Term Goals
+# Goals
 ## Modular composition
 * Replace the existing Extractor and Merger tools in SemGen with Stage tool
     - Separate extractor logic from the tab UI.
