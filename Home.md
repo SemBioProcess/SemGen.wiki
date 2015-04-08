@@ -7,6 +7,8 @@
 
 * Create a centralized repository of SemSim models (VPRKB?) and allow SemGen users to search and retrieve models from the repository. We will need to maintain a distinction between the uses/goals of a VPRKB and those of a PhysioMap. Perhaps they can be identical, but VPR use-cases (e.g., mappings to gene DBs) and PhysioMap use-cases (e.g., multiscale reasoning beyond CV use-cases) may require separate, but surely compatible, implementations.
 
+* Improve clean-up of merged models, e.g. removing orphaned parts of model 
+
 ## Model translation
 * Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
 
@@ -19,11 +21,19 @@
 * Refine SBML-to-SemSim converter
 
 ## Annotation
+* Recursive processing of CellML units for automated property annotation
+
+* Develop additional methods to make property annotation more automated
+
+* Convert all FMA URI's to the new scheme
+
 * Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).
 
     - Set up server for storing RDF triples.
     - Create methods for interfacing with server.
     - Create logic for interpreting database format.
+
+* Support object property statements on custom physical entities such as <part_of>
 
 * Show process participants in annotation panel
 
@@ -49,6 +59,8 @@
 
 ## SemSim API
 * Public release of the SemSim API
+
+* Defining and possibly renaming SemSim base object properties
 
 ## General
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
