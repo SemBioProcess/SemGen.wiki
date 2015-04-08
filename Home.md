@@ -9,9 +9,13 @@
 
 ## Model translation
 * Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
+
 * Allow models originating from CellML to be merged with other models from other formats.
+
 * Develop SemSim-to-MATLAB converter
+
 * Develop SemSim-to-SBML converter
+
 * Refine SBML-to-SemSim converter
 
 ## Annotation
@@ -22,15 +26,25 @@
     - Create logic for interpreting database format.
 
 * Show process participants in annotation panel
+
 * Set highlighted text in the code editor as the free text
+
 * Copy annotations between codewords
+
 * Paper citations
+
 * Ability to create composite annotations without attaching them to codewords/submodels.
+
 * Ability to hide codewords/submodels
+
 * User settable flags for annotator lists. 
+
 * View Paper in Text Display
+
 * Compile CellML and show equations/compartments
+
 * Display descriptions in ontology term reference selection dialogs
+
 * Mark codewords using custom annotations
 
 ## SemSim API
