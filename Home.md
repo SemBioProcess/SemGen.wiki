@@ -26,7 +26,7 @@
     - Create methods for interfacing with server.
     - Create logic for interpreting database format.
 
-* Support object property statements on custom physical entities such as <part_of>
+* Support object property statements on custom physical entities such as part_of
 
 * Determine if UNIPROT, rather than the Protein Ontology is what we should use for protein terms
 
