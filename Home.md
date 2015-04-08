@@ -1,7 +1,7 @@
 ### Long Term Goals:#
-*Replace the existing Extractor and Merger tools in SemGen with a single drag-and-drop "Composer" tool that uses D3 visualization to support model extraction and merging workflows.
+* Replace the existing Extractor and Merger tools in SemGen with a single drag-and-drop "Composer" tool that uses D3 visualization to support model extraction and merging workflows.
 
-*Separate extractor logic from the tab UI.
+* Separate extractor logic from the tab UI.
 
 *Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. For example, "arterial resistance" and "arteriolar resistance"   A second example: total aortic <flow rate> vs. the same flow rate expressed as the product of a <flow rate per unit area> times a <cross-sectional area> of aorta. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users. Establishing semantic similarity between properties requires formalizing and stablizing the OPB semantic model of property classes and relations; a work in progress but nearing completion.
 
