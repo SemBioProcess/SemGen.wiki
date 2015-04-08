@@ -35,6 +35,8 @@
 
 * Support object property statements on custom physical entities such as <part_of>
 
+* Determine if UNIPROT, rather than the Protein Ontology is what we should use for protein terms
+
 * Show process participants in annotation panel
 
 * Set highlighted text in the code editor as the free text
@@ -43,11 +45,11 @@
 
 * Paper citations
 
-* Ability to create composite annotations without attaching them to codewords/submodels.
+* Refine UI for creating composite annotations without attaching them to codewords/submodels.
 
 * Ability to hide codewords/submodels
 
-* User settable flags for annotator lists. 
+* User settable flags for annotator lists 
 
 * View Paper in Text Display
 
@@ -55,12 +57,12 @@
 
 * Display descriptions in ontology term reference selection dialogs
 
-* Mark codewords using custom annotations
+* Mark codewords using custom annotations such as the provenance for a parameter value
 
 ## SemSim API
 * Public release of the SemSim API
 
-* Defining and possibly renaming SemSim base object properties
+* Formally defining and possibly renaming SemSim base object properties
 
 ## General
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
