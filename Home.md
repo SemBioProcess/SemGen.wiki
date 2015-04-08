@@ -52,7 +52,7 @@
 
 * Mark codewords using custom annotations such as the provenance for a parameter value
 
-## Model translation
+## Model-to-model translation
 * Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats. 
 
 * Allow models originating from CellML to be merged with other models from other formats.
