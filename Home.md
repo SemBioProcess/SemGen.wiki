@@ -72,7 +72,7 @@ SemGen 3.0 release goals are in __bold__.
 
 * Allow models originating from CellML to be merged with other models from other formats.
 
-* Develop SemSim-to-MATLAB converter
+* __Develop SemSim-to-MATLAB converter__
 
 * Develop SemSim-to-SBML converter
 
