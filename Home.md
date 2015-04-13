@@ -1,4 +1,6 @@
 # Goals
+(SemGen 3.0 release goals in __bold__.)
+
 ## Modular composition
 * __Replace the existing Extractor and Merger tools in SemGen with Stage tool__
     - __Separate extractor logic from the tab UI.__
