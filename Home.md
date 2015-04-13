@@ -36,7 +36,7 @@ SemGen 3.0 release goals are in __bold__.
 
 * __Determine if UNIPROT, rather than the Protein Ontology is what we should use for protein terms__
 
-* __Determine if Experimental Factor Ontology is suitable for annotating model experimental conditions.__
+* __Determine if Experimental Factor Ontology is suitable for annotating model experimental conditions. (The Ontology for Biomedical Investigations might be an alternative.)__
 
 * __Show process participants in annotation panel__
 
