@@ -1,7 +1,7 @@
 # Goals
 ## Modular composition
 * __Replace the existing Extractor and Merger tools in SemGen with Stage tool__
-    - Separate extractor logic from the tab UI.
+    - Separate extractor logic from the tab UI.__
 
 * Get the Stage working on non-Windows machines
 
