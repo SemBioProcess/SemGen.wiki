@@ -2,6 +2,8 @@
 SemGen 3.0 release goals are in __bold__.
 
 ## Modular composition
+### Stage development
+
 * __Replace the existing Extractor and Merger tools in SemGen with Stage tool__
     - __Separate extractor logic from the tab UI.__
 
@@ -9,25 +11,28 @@ SemGen 3.0 release goals are in __bold__.
 
 * __Improve submodel layouts and rendering performance in Stage__
 
+* __Create PhysioMap visualization for models on the Stage__
+
+### Extraction & Merging
+
 * __Support extraction of original models from a merged model__
-
-* Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users. Establishing semantic similarity between properties requires formalizing and stabilizing the OPB semantic model of property classes and relations; a work in progress but nearing completion.
-
-* Create a centralized repository of SemSim models (VPRKB?) and allow SemGen users to search and retrieve models from the repository. We will need to maintain a distinction between the uses/goals of a VPRKB and those of a PhysioMap. Perhaps they can be identical, but VPR use-cases (e.g., mappings to gene DBs) and PhysioMap use-cases (e.g., multiscale reasoning beyond CV use-cases) may require separate, but surely compatible, implementations.
 
 * __Improve clean-up of merged models, e.g. removing orphaned parts of model__
 
-* __Create PhysioMap visualization for models on the Stage__
+* Add capability to add glue code to models or otherwise edit the equations being merged.
+
+* Allow a user to see what changes were made to merge two models
+
+* Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users. Establishing semantic similarity between properties requires formalizing and stabilizing the OPB semantic model of property classes and relations; a work in progress but nearing completion.
+
+### Searching
+
+* Create a centralized repository of SemSim models (VPRKB?) and allow SemGen users to search and retrieve models from the repository. We will need to maintain a distinction between the uses/goals of a VPRKB and those of a PhysioMap. Perhaps they can be identical, but VPR use-cases (e.g., mappings to gene DBs) and PhysioMap use-cases (e.g., multiscale reasoning beyond CV use-cases) may require separate, but surely compatible, implementations.
 
 ## Annotation
 * __Recursive processing of CellML units for automated property annotation__
 
-* Develop additional methods to make property annotation more automated
-
-* Convert all FMA URI's in previously-annotated models to the new scheme
-
 * __Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).__
-
     - __Set up server for storing RDF triples.__
     - __Create methods for interfacing with server.__
     - __Create logic for interpreting database format.__
@@ -40,6 +45,14 @@ SemGen 3.0 release goals are in __bold__.
 
 * __Determine if Experimental Factor Ontology is suitable for annotating model experimental conditions. (The Ontology for Biomedical Investigations might be an alternative.)__
 
+* __Refine UI for creating composite annotations without attaching them to codewords/submodels.__
+
+* __MathML equation parsing and display__
+
+* Develop additional methods to make property annotation more automated
+
+* Convert all FMA URI's in previously-annotated models to the new scheme
+
 * Show process participants in annotation panel
 
 * Set highlighted text in the code editor as the free text
@@ -48,15 +61,11 @@ SemGen 3.0 release goals are in __bold__.
 
 * Paper citations
 
-* __Refine UI for creating composite annotations without attaching them to codewords/submodels.__
-
 * Ability to hide codewords/submodels
 
 * User settable flags for annotator lists 
 
 * View Paper in Text Display
-
-* __MathML equation parsing and display__
 
 * Compile CellML and show equations/compartments (Max: Chris can you explain what you mean a bit more here?)
 
@@ -64,21 +73,16 @@ SemGen 3.0 release goals are in __bold__.
 
 * Mark codewords using custom annotations such as the provenance for a parameter value
 
-## Merging
-* Add capability to add glue code to models or otherwise edit the equations being merged.
-
-* Allow a user to see what changes were made to merge two models
-
 ## Model-to-model translation
 * __Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats.__
 
-* Allow models originating from CellML to be merged with other models from other formats.
-
 * __Develop SemSim-to-MATLAB converter__
+
+* __Refine SBML-to-SemSim converter__
 
 * Develop SemSim-to-SBML converter
 
-* __Refine SBML-to-SemSim converter__
+* Allow models originating from CellML to be merged with other models from other formats.
 
 ## SemSim API
 * __Formally defining and possibly renaming SemSim base object properties__
