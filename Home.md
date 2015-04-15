@@ -26,11 +26,11 @@ SemGen 3.0 release goals are in __bold__.
 
 * Convert all FMA URI's in previously-annotated models to the new scheme
 
-* Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).
+* __Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).__
 
-    - Set up server for storing RDF triples.
-    - Create methods for interfacing with server.
-    - Create logic for interpreting database format.
+    - __Set up server for storing RDF triples.__
+    - __Create methods for interfacing with server.__
+    - __Create logic for interpreting database format.__
 
 * __Support object property statements on custom physical entities such as part_of__
 
