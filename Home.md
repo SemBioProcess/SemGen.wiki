@@ -87,7 +87,7 @@ SemGen 3.0 release goals are in __bold__.
 ## SemSim API
 * __Formally defining and possibly renaming SemSim base object properties__
 
-* __Public release of the SemSim API__
+* Public release of the SemSim API
 
 ## General
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
