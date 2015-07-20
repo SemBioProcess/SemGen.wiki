@@ -95,3 +95,5 @@ SemGen 3.0 release goals are in __bold__.
 * Convert to a project (like JSim) based file format
 
 * Integrate PMR search API _Janet_ into SemGen
+
+* JSim-SemGen integration
