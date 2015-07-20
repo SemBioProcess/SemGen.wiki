@@ -53,9 +53,9 @@ SemGen 3.0 release goals are in __bold__.
 
 * Convert all FMA URI's in previously-annotated models to the new scheme
 
-* Show process participants in annotation panel
+* <strike>Show process participants in annotation panel</strike>
 
-* Set highlighted text in the code editor as the free text
+* <strike>Set highlighted text in the code editor as the free text</strike>
 
 * Copy annotations between codewords
 
@@ -93,3 +93,5 @@ SemGen 3.0 release goals are in __bold__.
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
 
 * Convert to a project (like JSim) based file format
+
+* Integrate PMR search API _Janet_ into SemGen
