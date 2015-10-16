@@ -4,10 +4,10 @@ SemGen 3.0 release goals are in __bold__.
 ## Modular composition
 ### Stage development
 
-* __Replace the existing Extractor and Merger tools in SemGen with Stage tool__
-    - __Separate extractor logic from the tab UI.__
+* Replace the existing Extractor and Merger tools in SemGen with Stage tool
+    - Separate extractor logic from the tab UI.
 
-* __Get the Stage working on non-Windows machines__
+* <strike>__Get the Stage working on non-Windows machines__</strike>
 
 * __Improve submodel layouts and rendering performance in Stage__
 
@@ -15,9 +15,9 @@ SemGen 3.0 release goals are in __bold__.
 
 ### Extraction & Merging
 
-* __Support extraction of original models from a merged model__
+* Support extraction of original models from a merged model
 
-* __Improve clean-up of merged models, e.g. removing orphaned parts of model__
+* <strike>__Improve clean-up of merged models, e.g. removing orphaned parts of model__</strike>
 
 * Add capability to add glue code to models or otherwise edit the equations being merged.
 
@@ -32,22 +32,22 @@ SemGen 3.0 release goals are in __bold__.
 ## Annotation
 * __Recursive processing of CellML units for automated property annotation__
 
-* __Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).__
-    - __Set up server for storing RDF triples.__
-    - __Create methods for interfacing with server.__
-    - __Create logic for interpreting database format.__
+* Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).
+    - Set up server for storing RDF triples.
+    - Create methods for interfacing with server.
+    - Create logic for interpreting database format.
 
-* __Support object property statements on custom physical entities such as part_of__
+* <strike>__Support object property statements on custom physical entities such as part_of__</strike>
 
-* __Improved support for ionic and molecular states (bound, total, free, etc.)__
+* Improved support for ionic and molecular states (bound, total, free, etc.)
 
-* __Determine if UNIPROT, rather than the Protein Ontology is what we should use for protein terms__
+* <strike>__Determine if UNIPROT, rather than the Protein Ontology is what we should use for protein terms__</strike>
 
-* __Determine if Experimental Factor Ontology is suitable for annotating model experimental conditions. (The Ontology for Biomedical Investigations might be an alternative.)__
+* <strike>__Determine if Experimental Factor Ontology is suitable for annotating model experimental conditions. (The Ontology for Biomedical Investigations might be an alternative.)__</strike>
 
-* __Refine UI for creating composite annotations without attaching them to codewords/submodels.__
+* <strike>__Refine UI for creating composite annotations without attaching them to codewords/submodels.__</strike>
 
-* __MathML equation parsing and display__
+* MathML equation parsing and display
 
 * Develop additional methods to make property annotation more automated
 
@@ -74,18 +74,22 @@ SemGen 3.0 release goals are in __bold__.
 * Mark codewords using custom annotations such as the provenance for a parameter value
 
 ## Model-to-model translation
-* __Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats.__
+* Create unified interchange format for representing models in SemSim which allows lossless conversion between formats.
 
-* __Develop SemSim-to-MATLAB converter__
+* <strike>__Refine CellML-to-SemSim and SemSim-to-CellML converters to support lossless round tripping between these formats.__</strike>
 
-* __Refine SBML-to-SemSim converter__
+* Develop SemSim-to-MATLAB converter
+
+* <strike>__Refine SBML-to-SemSim converter__</strike>
 
 * Develop SemSim-to-SBML converter
 
 * Allow models originating from CellML to be merged with other models from other formats.
 
 ## SemSim API
-* __Formally defining and possibly renaming SemSim base object properties__
+* <strike>__Formally defining and possibly renaming SemSim base object properties__</strike>
+
+* Subsume SemSim type constants under enum types.
 
 * Public release of the SemSim API
 
@@ -97,3 +101,5 @@ SemGen 3.0 release goals are in __bold__.
 * Integrate PMR search API _Janet_ into SemGen
 
 * JSim-SemGen integration
+
+* Allow users to define ontologies outside the SemSim canon.
