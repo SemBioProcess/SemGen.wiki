@@ -4,7 +4,7 @@
 
 2. When a model is loaded on to the Stage it would be helpful if the model node and/or name flashed a green check mark or gave some other indication of success.
 
-3. - Consider using a non-gray color for the model nodes. Gray is often used to indicate that something is hidden or not available for use.
+3. Consider using a non-gray color for the model nodes. Gray is often used to indicate that something is hidden or not available for use.
 
 4.Force-directed graph visualizations should be zoomable (important for large models).
 
@@ -16,7 +16,7 @@
 
 8. Consider using a persistent, shorter search bar at the top of the interface. Also, the background behind the search results is transparent - this looks like a mistake. Make it solid or perhaps semi-transparent.
 
-9. - Consider a persistent navigation toolbar that does not overlap with the model visualizations. Also might consider a toggle-able option for either making the visualization fill all available space on the screen, or keep it from overlapping with the toolbars & buttons in the interface.  
+9. Consider a persistent navigation toolbar that does not overlap with the model visualizations. Also might consider a toggle-able option for either making the visualization fill all available space on the screen, or keep it from overlapping with the toolbars & buttons in the interface.  
 
 10. Use of the hamburger menu icon is apparently quite contentious among the design community.
 
