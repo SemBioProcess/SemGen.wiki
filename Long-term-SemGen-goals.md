@@ -9,9 +9,9 @@ SemGen 3.0 release goals are in __bold__.
 
 * <strike>__Get the Stage working on non-Windows machines__</strike>
 
-* __Improve submodel layouts and rendering performance in Stage__
+* <strike>__Improve submodel layouts and rendering performance in Stage__</strike>
 
-* __Create PhysioMap visualization for models on the Stage__
+* <strike>__Create PhysioMap visualization for models on the Stage__</strike>
 
 ### Extraction & Merging
 
@@ -30,7 +30,7 @@ SemGen 3.0 release goals are in __bold__.
 * Create a centralized repository of SemSim models (VPRKB?) and allow SemGen users to search and retrieve models from the repository. We will need to maintain a distinction between the uses/goals of a VPRKB and those of a PhysioMap. Perhaps they can be identical, but VPR use-cases (e.g., mappings to gene DBs) and PhysioMap use-cases (e.g., multiscale reasoning beyond CV use-cases) may require separate, but surely compatible, implementations.
 
 ## Annotation
-* __Recursive processing of CellML units for automated property annotation__
+* <strike>__Recursive processing of CellML units for automated property annotation__</strike>
 
 * Support search and retrieval of composite annotations that have already been applied to SemSim models (currently, Chris plans to make composites accessible via the VPRKB, then we can provide a mechanism for querying the VPRKB in SemGen).
     - Set up server for storing RDF triples.
@@ -82,21 +82,21 @@ SemGen 3.0 release goals are in __bold__.
 
 * <strike>__Refine SBML-to-SemSim converter__</strike>
 
-* Develop SemSim-to-SBML converter
+* <strike>Develop SemSim-to-SBML converter</strike>
 
-* Allow models originating from CellML to be merged with other models from other formats.
+* <strike>Allow models originating from CellML to be merged with other models from other formats.</strike>
 
 ## SemSim API
 * <strike>__Formally defining and possibly renaming SemSim base object properties__</strike>
 
-* Subsume SemSim type constants under enum types.
+* <strike>Subsume SemSim type constants under enum types.</strike>
 
 * Public release of the SemSim API
 
 ## General
 * Recognize basic mathematical equivalencies (ie: x^-y = 1/(x^y))
 
-* Convert to a project (like JSim) based file format
+* <strike>Convert to a project (like JSim) based file format</strike>
 
 * Integrate PMR search API _Janet_ into SemGen
 
