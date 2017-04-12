@@ -1,4 +1,4 @@
-**Notes from Max's January 4th, 2016 meeting with his sister Loretta Neal, a professional information designer, during which they discussed the Stage UI design.**
+**Notes from Max's January 4th, 2016 meeting with his sister, an information designer, during which they discussed the Stage UI design.**
 
 1. When a new user starts interacting with the Stage there are no instructions on how to get started. It would be useful to have a text field that provides a "how to get started" message. Also, it would be good to include links to the putative demo videos that Brian will create. Loretta stressed the point that a first impression is key - you want to give the users value in their first experience with the software.
 
