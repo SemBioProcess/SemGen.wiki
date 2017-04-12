@@ -30,7 +30,7 @@ _**Always create a custom term for physical processes.**_
 
 _**Rationale:** Currently there is no reference ontology for multi-scale biological processes that associates the processes with their physical entities participants. This information is crucial for automating model composition because it indicates how the processes affect the thermodynamic states of the physical entities in the system. This information is also critical for intelligently re-formulating conservation and flow equations during the model merging process. The long-term vision is to eventually create a reference ontology of logically-defined biological processes by “harvesting” the custom process terms in SemSim models and aggregating them into a single knowledge base._
 
-[comment]: <> (If the process is not thermodynamically conserved, what do we do? consumers and producers?)
+[//]: # (If the process is not thermodynamically conserved, what do we do? consumers and producers?)
 
 ## 5. Annotate codewords that are properties of constitutive dependencies with OPB property terms
 _These include curve-shaping constants, reaction rate parameters, resistances, and other properties that are defined by the relationship between two or more disjoint physical properties._
@@ -52,20 +52,21 @@ _These are annotations that apply to the model as a whole - curatorial metadata,
 * Provide the PubMed ID and title of the model’s reference publication
 * Provide a list of authors associated with the model
 * Provide the contact name and email for those who annotated the model
-
-[//]: # (Use vCards?)
 * Provide a description of the model (the reference publication abstract could be used). Try to keep under 300 words
 * Enter any other high-level annotations that precisely describe the collection of processes simulated by the model (for example, a glycolysis model could have the annotation GO:glycolysis).
-[comment]: <> (Others? Cut some of above?)
+
+[//]: # (Use vCards?)
+[//]: # (Other model-level annotations? Cut some of above?)
 
 
 ## 8. Rules of thumb
 * Be as precise as possible with your annotations
 * Use a composite annotation wherever possible
 * If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation term that provides a precise definition 
-[comment]: <> (What are the recommended ontologies for this? SNOMED? NCI Thesaurus?)
 * Assert all custom entities and processes as a subclass of some reference ontology concept so that software tools can assess their semantic context.
-[comment]: <> (Should we use identifiers.org/isVersionOf for this?)
+
+[//]: # (What are the recommended ontologies for singular terms? SNOMED? NCI Thesaurus?)
+[//]: # (Should we use identifiers.org/isVersionOf for subclassing custom terms?)
 
 
 With SemGen we aim to guide and constrain the annotation process to ensure a high level of quality and consistency in semantic annotation. If you have suggestions about how to improve quality and/or consistency, please contact Maxwell Neal: mneal { at } uw [ dot ] edu. 
