@@ -12,7 +12,7 @@ _SemGen will attempt to accurately identify the OPB:Physical property that a cod
 * Always use an OPB term
 * In ambiguous cases, SemGen will not include a property annotation; it will be the user’s responsibility to specify it. In the future SemGen will offer suggestions on which OPB terms might be appropriate.
 
-## 3. Annotate codewords that are properties of **physical entities**
+## 3. Annotate the codewords that represent properties of **physical entities**
 _Use the following recommended reference ontologies or create a custom term if an ontology term with the precise meaning is not available:_
 
 * Foundational Model of Anatomy (FMA) for macromolecular structures on up
@@ -22,17 +22,17 @@ _Use the following recommended reference ontologies or create a custom term if a
 * Protein Ontology (PR) for proteins
 * Chemical Entities of Biological Interest (ChEBI) for atoms and small molecules (e.g. metabolites)
 
-## 4. Annotate codewords that are properties of physical processes
+## 4. Annotate the codewords that represent properties of physical processes
 
 _**Always create a custom term for physical processes.**_
 * Provide a precise, human-readable definition for the new term. 
-* Define the term logically by specifying the thermodynamic sources, sinks and any mediating entities that participate in the process (SemGen provides an interface for this that allows the user to select from the physical entities entered in step 3).
+* Define the term logically by specifying the dynamical sources, sinks and mediating entities that participate in the process (SemGen provides an interface for this that allows the user to select from the physical entities entered in step 3).
 
 _**Rationale:** Currently there is no reference ontology for multi-scale biological processes that associates the processes with their physical entities participants. This information is crucial for automating model composition because it indicates how the processes affect the thermodynamic states of the physical entities in the system. This information is also critical for intelligently re-formulating conservation and flow equations during the model merging process. The long-term vision is to eventually create a reference ontology of logically-defined biological processes by “harvesting” the custom process terms in SemSim models and aggregating them into a single knowledge base._
 
 [//]: # (If the process is not thermodynamically conserved, what do we do? consumers and producers?)
 
-## 5. Annotate codewords that are properties of constitutive dependencies with OPB property terms
+## 5. Annotate the codewords that are properties of constitutive dependencies with OPB constitutive property terms
 _These include curve-shaping constants, reaction rate parameters, resistances, and other properties that are defined by the relationship between two or more disjoint physical properties._
 
 * Apply an OPB property to the codeword's composite annotation and leave the rest of the composite empty.
