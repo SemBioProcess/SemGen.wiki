@@ -32,7 +32,7 @@ _**Rationale:** Currently there is no reference ontology for multi-scale biologi
 
 [//]: # (If the process is not thermodynamically conserved, what do we do? consumers and producers?)
 
-## 5. Annotate the codewords that are properties of constitutive dependencies with OPB constitutive property terms
+## 5. Annotate the codewords that are properties of constitutive dependencies using terms subclassed under OPB:Constitutive property.
 _These include curve-shaping constants, reaction rate parameters, resistances, and other properties that are defined by the relationship between two or more disjoint physical properties._
 
 * Apply an OPB property to the codeword's composite annotation and leave the rest of the composite empty.
