@@ -36,7 +36,7 @@ _**Rationale:** Currently there is no reference ontology for multi-scale biologi
 _These include curve-shaping constants, reaction rate parameters, resistances, and other properties that are defined by the relationship between two or more disjoint physical properties._
 
 * Apply an OPB property to the codeword's composite annotation and leave the rest of the composite empty.
-* In future versions, SemGen will be able to automatically determine the constitutive dependency associated with the physical property based on the OPB annotation._
+* In future versions, SemGen will be able to automatically determine the constitutive dependency associated with the physical property based on the OPB annotation.
 
 
 ## 6. Delineate and annotate sub-models
