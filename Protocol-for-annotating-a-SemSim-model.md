@@ -40,7 +40,7 @@ _These include curve-shaping constants, reaction rate parameters, resistances, a
 
 
 ## 6. Delineate and annotate sub-models
-_A SemSim sub-model is defined as a model section comprised of one or more codewords and the computations that solve them. Any codewords required for these computations, but which are not explicitly included in the sub-model, must go “along for the ride” as input parameters._
+_A SemSim sub-model is defined as a model section comprised of one or more codewords and the computations that solve them. Any codewords required for these computations, but which are not explicitly included in the sub-model, go “along for the ride” as input parameters._
 
 * Provide a free-text definition for the sub-model
 * Identify the codewords in the sub-model and any sub-models that it subsumes
@@ -52,7 +52,7 @@ _These are annotations that apply to the model as a whole - curatorial metadata,
 * Provide the PubMed ID and title of the model’s reference publication
 * Provide a list of authors associated with the model
 * Provide the contact name and email for those who annotated the model
-* Provide a description of the model (the reference publication abstract could be used). Try to keep under 300 words
+* Provide a description of the model (the reference publication abstract could be used). Try to keep it concise
 * Enter any other high-level annotations that precisely describe the collection of processes simulated by the model (for example, a glycolysis model could have the annotation GO:glycolysis).
 
 [//]: # (Use vCards?)
