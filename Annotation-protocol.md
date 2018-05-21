@@ -10,7 +10,7 @@ _This step simplifies subsequent annotation steps by removing the need to look u
 _SemGen will attempt to accurately identify the OPB:Physical property that a codeword represents based on the codeword’s physical units and its mathematical relationship to other codewords;  however, these assignments are not guaranteed to be correct._
 
 * Always use an OPB term
-* In ambiguous cases, SemGen will not include a property annotation; it will be the user’s responsibility to specify it. In the future SemGen will offer suggestions on which OPB terms might be appropriate.
+* In ambiguous cases, SemGen will not include a property annotation; it will be the user’s responsibility to specify it. In the future, SemGen will offer suggestions on which OPB terms might be appropriate.
 
 ## 3. Annotate the codewords that represent properties of **physical entities**
 _Use the following recommended reference ontologies or create a custom term if an ontology term with the precise meaning is not available:_
