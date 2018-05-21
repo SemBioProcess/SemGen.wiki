@@ -40,7 +40,7 @@ _These include curve-shaping constants, reaction rate parameters, resistances, a
 
 
 ## 6. Delineate and annotate sub-models
-_A SemSim sub-model is defined as a model section comprised of one or more codewords and the computations that solve them. Any codewords required for these computations, but which are not explicitly included in the sub-model, go “along for the ride” as input parameters._
+_A SemSim sub-model is defined as a model section comprised of one or more codewords and the computations that solve them. Any codewords required for these computations, but which are not explicitly included in the sub-model, go “along for the ride” as input parameters when extracting a submodel._
 
 * Provide a free-text definition for the sub-model
 * Identify the codewords in the sub-model and any sub-models that it subsumes
