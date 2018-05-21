@@ -52,7 +52,7 @@ _These are annotations that apply to the model as a whole, e.g. curatorial metad
 * Provide the PubMed ID and title of the model’s reference publication
 * Provide a list of authors associated with the model
 * Provide the contact name and email for those who annotated the model
-* Provide a description of the model (the reference publication abstract could be used). Try to keep it concise
+* Provide a concise description of the model (the reference publication abstract could be used).
 * Enter any other high-level annotations that precisely describe the collection of processes simulated by the model (for example, a glycolysis model could have the annotation GO:glycolysis).
 
 [//]: # (Use vCards?)
