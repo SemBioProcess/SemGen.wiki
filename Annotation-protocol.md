@@ -46,7 +46,7 @@ _A SemSim sub-model is defined as a model section comprised of one or more codew
 * Identify the codewords in the sub-model and any sub-models that it subsumes
 
 ## 7. Provide model-level annotations
-_These are annotations that apply to the model as a whole - curatorial metadata, etc._
+_These are annotations that apply to the model as a whole, e.g. curatorial metadata._
 
 * Describe the taxon in which the simulated processes occur using an NCBI organismal taxonomy reference term
 * Provide the PubMed ID and title of the model’s reference publication
