@@ -6,7 +6,7 @@
 
 3. Consider using a non-gray color for the model nodes. Gray is often used to indicate that something is hidden or not available for use.
 
-4. Force-directed graph visualizations should be zoomable (important for large models).
+4. Force-directed graph visualizations should be zoomable (important for large models). NOTE: This has been implemented.
 
 5. Is there a way to indicate the importance of certain nodes? This could be useful for helping users navigate complex graphs, but I'm not sure how we can quantify the "importance" of a submodel or variable node...
 
