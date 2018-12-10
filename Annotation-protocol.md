@@ -21,6 +21,7 @@ _Use the following recommended reference ontologies or create a custom term if a
 * GeneOntology:cellular component for subcellular structures not in the FMA
 * Protein Ontology (PR) for proteins
 * Chemical Entities of Biological Interest (ChEBI) for atoms and small molecules (e.g. metabolites)
+* Ontology for Biomedical Investigations (OBI) for laboratory materials
 
 ## 4. Annotate the codewords that represent properties of physical processes
 
