@@ -37,8 +37,7 @@ _**Rationale:** Currently there is no reference ontology for multi-scale biologi
 
 _**Conventionally, physical forces are not given unique names, so physical forces are always anonymous in SemSim models**_ 
 * Define the force logically by specifying the dynamical sources and sinks that generate the force (SemGen provides an interface for this that allows the user to select from the physical entities entered in step 3). 
-
-If a sink is unspecified, the sink is considered to be whatever "ground" is applicable, given the OPB force property term used in the composite annotation. For example, the ground for a codeword annotated as an OPB:Electrical potential would be the electrical ground; the ground for a codeword annotated as an OPB:Temperature would be the ambient temperature.
+* If a sink is unspecified, the sink is considered to be whatever "ground" is applicable, given the OPB force property term used in the composite annotation. For example, the ground for a codeword annotated as an OPB:Electrical potential would be the electrical ground; the ground for a codeword annotated as an OPB:Temperature would be the ambient temperature.
 
 _**Rationale:** There is no comprehensive set of knowledge resource terms that define specific physical forces, and so forces are defined logically within SemSim models by virtue of the thermodynamic sources and sinks that generate them._
 
