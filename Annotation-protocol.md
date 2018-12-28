@@ -33,20 +33,29 @@ _**Rationale:** Currently there is no reference ontology for multi-scale biologi
 
 [//]: # (If the process is not thermodynamically conserved, what do we do? consumers and producers?)
 
-## 5. Annotate the codewords that are properties of constitutive dependencies using terms subclassed under OPB:Constitutive property.
+## 5. Annotate the codewords that represent properties of physical forces
+
+_**Conventionally, physical forces are not given unique names, so physical forces are always anonymous in SemSim models**_ 
+* Define the force logically by specifying the dynamical sources and sinks that generate the force (SemGen provides an interface for this that allows the user to select from the physical entities entered in step 3). 
+
+If a sink is unspecified, the sink is considered to be whatever "ground" is applicable, given the OPB force property term used in the composite annotation. For example, the ground for a codeword annotated as an OPB:Electrical potential would be the electrical ground; the ground for a codeword annotated as an OPB:Temperature would be the ambient temperature.
+
+_**Rationale:** There is no comprehensive set of knowledge resource terms that define specific physical forces, and so forces are defined logically within SemSim models by virtue of the thermodynamic sources and sinks that generate them._
+
+## 6. Annotate the codewords that are properties of constitutive dependencies using terms subclassed under OPB:Constitutive property.
 _These include curve-shaping constants, reaction rate parameters, resistances, and other properties that are defined by the relationship between two or more disjoint physical properties._
 
 * Apply an OPB property to the codeword's composite annotation and leave the rest of the composite empty.
 * In future versions, SemGen will be able to automatically determine the constitutive dependency associated with the physical property based on the OPB annotation.
 
 
-## 6. Delineate and annotate sub-models
+## 7. Delineate and annotate sub-models
 _A SemSim sub-model is defined as a model section comprised of one or more codewords and the computations that solve them. Any codewords required for these computations, but which are not explicitly included in the sub-model, go “along for the ride” as input parameters when extracting a submodel._
 
 * Provide a free-text definition for the sub-model
 * Identify the codewords in the sub-model and any sub-models that it subsumes
 
-## 7. Provide model-level annotations
+## 8. Provide model-level annotations
 The following are some basic recommendations for applying metadata to the model as a whole (such as curatorial information). The question of how this metadata should be structured and formatted across modeling formats remains open. _
 
 * Describe the taxon in which the simulated processes occur using an NCBI organismal taxonomy reference term
@@ -59,7 +68,7 @@ The following are some basic recommendations for applying metadata to the model 
 [//]: # (Other model-level annotations? Cut some of above?)
 
 
-## 8. Rules of thumb
+## 9. Rules of thumb
 * Be as precise as possible with your annotations
 * Use a composite annotation wherever possible
 * If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation term that provides a precise definition 
