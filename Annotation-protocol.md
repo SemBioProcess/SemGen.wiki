@@ -70,7 +70,7 @@ The following are some basic recommendations for applying metadata to the model 
 ## 9. Rules of thumb
 * Be as precise as possible with your annotations
 * Use a composite annotation wherever possible
-* If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation term that provides a precise definition 
+* If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation term that provides a precise definition. If a singular annotation term is not available, send a term request to the curators of the appropriate knowledge resource.
 * Assert all custom entities and processes as a subclass of some reference ontology concept so that software tools can assess their semantic context.
 
 [//]: # (What are the recommended ontologies for singular terms? SNOMED? NCI Thesaurus?)
