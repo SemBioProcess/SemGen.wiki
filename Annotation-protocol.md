@@ -35,7 +35,8 @@ _**Rationale:** Currently there is no reference ontology for multi-scale biologi
 
 ## 5. Annotate the codewords that represent properties of physical forces
 
-_**Conventionally, physical forces are not given unique names, so physical forces are always anonymous in SemSim models**_ 
+_**Conventionally, physical forces are not given unique names, so physical forces are always anonymous in SemSim models.
+Examples of forces include electrical potentials, chemical potentials, fluid pressures, and temperatures.**_ 
 * Define the force logically by specifying the dynamical sources and sinks that generate the force (SemGen provides an interface for this that allows the user to select from the physical entities entered in step 3). 
 * If a sink is unspecified, the sink is considered to be whatever "ground" is applicable, given the OPB force property term used in the composite annotation. For example, the ground for a codeword annotated as an _OPB:Electrical potential_ would be the electrical ground; the ground for a codeword annotated as an _OPB:Temperature_ would be the ambient temperature.
 
