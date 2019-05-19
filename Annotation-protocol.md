@@ -1,6 +1,6 @@
 ## 1. Provide free-text definitions for all codewords
   
-_This step simplifies subsequent annotation steps by removing the need to look up definitions in external sources such as journal articles. It provides a minimal, human-readable, semantic definition of the model._
+_This step simplifies subsequent annotation steps by removing the need to look up definitions in external sources such as journal articles. It provides a minimal, human-readable, semantic definition of the model. Model search tools can also leverage free-text definitions to help researchers retrieve models of interest._
 
 * Collect from source publication(s), in-line comments, communication with authors, etc.
 * Spell out acronyms
