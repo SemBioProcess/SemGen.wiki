@@ -3,8 +3,8 @@
 ## Modular composition
 ### Stage development
 
-* <strike>Replace the existing Extractor and Merger tools in SemGen with Stage tool
-    - Separate extractor logic from the tab UI.</strike>
+* <strike>Replace the existing Extractor and Merger tools in SemGen with Stage tool</strike>
+    <strike>- Separate extractor logic from the tab UI.</strike>
 
 * <strike>__Get the Stage working on non-Windows machines__</strike>
 
