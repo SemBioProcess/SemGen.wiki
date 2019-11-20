@@ -45,7 +45,7 @@ _Use the following recommended reference ontologies or create a custom term if a
 * Mouse Adult Gross Anatomy (MA) ontology for rodent-specific anatomy
 * Cell Type Ontology (CL) for cell types not provided by the FMA
 * Gene Ontology:cellular component for subcellular structures not in the FMA
-* Protein Ontology (PR) for proteins (UniProt can also be used to annotate proteins, but we recommend using terms from PR that are not taxon-specific)
+* Protein Ontology (PR) for proteins (UniProt can also be used, but unless proteins in a model must be disambiguated by their associated taxon, we recommend using terms from PR that are not taxon-specific)
 * Chemical Entities of Biological Interest (ChEBI) for atoms and small molecules (e.g. metabolites)
 * Ontology for Biomedical Investigations (OBI) for laboratory materials
 
