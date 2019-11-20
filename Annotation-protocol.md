@@ -1,11 +1,10 @@
 # Rules of thumb
 * Be as precise as possible with your annotations
 * Use a composite annotation wherever possible when annotating codewords
-* If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation that provides a precise definition. If a precise term for a singular annotation not available, send a term request to the curators of the appropriate knowledge resource.
-* Provide semantic context for custom terms used in composite annotations: Assert all custom entities and processes as a subclass of some reference ontology concept so that software tools can assess their semantic context.
+* If the codeword’s meaning cannot be captured with the composite annotation structure, use a singular annotation that provides a precise definition. If a precise term for a singular annotation is not available, send a term request to the curators of the appropriate knowledge resource.
+* Provide semantic context for custom terms used in composite annotations: Assert each custom physical entity and process as a subclass of some knowledge resource reference term so that software tools can place custom terms within the broader landscape of biomedical semantics.
 
 [//]: # (What are the recommended ontologies for singular terms? SNOMED? NCI Thesaurus?)
-[//]: # (Should we use identifiers.org/isVersionOf for subclassing custom terms?)
 
 With SemGen we aim to guide and constrain the annotation process to ensure a high level of quality and consistency in semantic annotation. If you have suggestions about how to improve quality and/or consistency, please contact Maxwell Neal: mneal { at } uw [ dot ] edu. 
 
