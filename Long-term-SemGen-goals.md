@@ -22,7 +22,7 @@
 
 * Allow a user to see what changes were made to merge two models
 
-* Identify and quantify semantic similarity between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users.
+* Identify and quantify semantic _similarity_ between physical properties during SemGen merging tasks. This way, SemGen will be able to recognize potential coupling points between related, but not identical, concepts. We have previously referred to this functionality as a “merging wizard.” We have also previously talked about implementing this wizard as a web service so that it is accessible to OpenCOR users.
 
 ### Searching
 
@@ -91,8 +91,6 @@
 
 * <strike>Convert to a project (like JSim) based file format</strike>
 
-* Integrate PMR search API _Janet_ into SemGen
+* Integrate PMR search into SemGen
 
-* JSim-SemGen integration
-
-* Allow users to define ontologies outside the SemSim canon.
+* Allow users to utilize ontologies outside the SemSim canon.
